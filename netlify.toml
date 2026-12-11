@@ -1,0 +1,8 @@
+[build]
+  command = "pnpm generate"
+  publish = "dist"
+
+# Asked by Netlify's deploy button.
+[template.environment]
+  CROON_URL = "Your Croon installation, without a trailing slash"
+  CROON_CONTENT_TOKEN = "A read token from Croon: Settings › Integrations › Site guide"
